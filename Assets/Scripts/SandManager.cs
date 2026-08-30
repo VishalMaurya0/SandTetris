@@ -19,6 +19,7 @@ public class SandManager : MonoBehaviour
     public Grid grid;
     public AudioManager AudioManager;
     public Dictionary<string, int[,]> _SHAPES = TETRIS_SHAPES.Shapes;
+    public GameObject datasenderUI;
     // public Leaderboard Leaderboard; // Removed as per request
 
     [Header("Timers & Intervals")]
@@ -1162,6 +1163,8 @@ public class SandManager : MonoBehaviour
         Debug.Log("Game Over!");
 
         gameOver = true;
+
+        datasenderUI.SetActive(true);
 
         if (score > highScore)
         {
