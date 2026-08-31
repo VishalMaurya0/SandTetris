@@ -360,7 +360,7 @@ public class SandManager : MonoBehaviour
             }
             if (gameOver && AfterGameOver == 1)
             {
-                SceneManager.LoadScene(SceneManager.GetActiveScene().name);
+                //SceneManager.LoadScene(SceneManager.GetActiveScene().name);
             }
             if (currentBlock == null) return;
 

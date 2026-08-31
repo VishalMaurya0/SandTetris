@@ -39,7 +39,8 @@ public class DataSender : MonoBehaviour
 
     public void OnSendButtonClicked()
     {
-        string authCode = loginCodeInputField != null ? loginCodeInputField.text : "";
+        // FIX APPLIED HERE: Added .Trim() to strip out invisible WebGL newline characters
+        string authCode = loginCodeInputField != null ? loginCodeInputField.text.Trim() : "";
 
         if (string.IsNullOrEmpty(authCode))
         {
